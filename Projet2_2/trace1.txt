@@ -1,0 +1,14 @@
+Manager1 -> R0 : cfp {'departure': [0, 4], 'arrival': [0, 3]}
+R0 -> Manager1 : proposal offer = 3
+Manager1 -> R1 : cfp {'departure': [0, 4], 'arrival': [0, 3]}
+R1 -> Manager1 : proposal offer = 6
+Manager1 -> R0 : accept-proposal payment = 3
+Manager1 -> R1 : reject-proposal
+R0 -> Manager1 : inform delivery done, real cost = 3
+Manager1 -> R0 : cfp {'departure': [0, 7], 'arrival': [0, 12]}
+R0 -> Manager1 : proposal offer = 9
+Manager1 -> R1 : cfp {'departure': [0, 7], 'arrival': [0, 12]}
+R1 -> Manager1 : proposal offer = 7
+Manager1 -> R1 : accept-proposal payment = 7
+Manager1 -> R0 : reject-proposal
+R1 -> Manager1 : inform delivery done, real cost = 7
