@@ -18,10 +18,6 @@ def create_grid(height,width):
 
 
 
-
-
-
-
 def main(argv):                   
 
     grid = create_grid(HEIGHT,WIDTH)

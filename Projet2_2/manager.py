@@ -46,12 +46,13 @@ class Manager():
             robot_index = proposals[0][1]
             robot = self.delivery_robots[robot_index]
             self.log(self.name, robot.name, "accept-proposal", f"payment = {proposals[0][0]}")
-            for p in proposals[1:]:
-                self.log(self.name, self.delivery_robots[p[1]].name, "reject-proposal")
             if(self.do_delivery(robot_index)):
                 self.log(robot.name, self.name, "inform", f"delivery done, real cost = {robot.true_cost}")
-                self.pay_robot(robot_index, proposals[0][0])    
+                self.pay_robot(robot_index, proposals[0][0])
+                for p in proposals[1:]:                       
+                    self.log(self.name, self.delivery_robots[p[1]].name, "reject-proposal")
                 return True
+            self.log(robot.name, self.name, "failure", "Task reassigned")   
             proposals.pop(0)
             
         return False
@@ -62,3 +63,4 @@ class Manager():
 
     def pay_robot(self,index,payment):
         self.delivery_robots[index].receive_payment(payment)
+        #self.delivery_robots[index].receive_payment(15)

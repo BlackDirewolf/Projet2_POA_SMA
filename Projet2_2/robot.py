@@ -1,13 +1,31 @@
 import random
+import math
 
 REFUSE = "refuse"  
+FAIL_PROB = 0.1
 
 def honest_offer(true_cost):
+    return true_cost
+
+def greedy_offer(true_cost):
+    return math.ceil(true_cost*1.3)
+
+def optimistic_offer(true_cost):
+    return math.ceil(true_cost*0.7)
+
+def changing_offer(true_cost):
+    if(true_cost <= 10):
+        return math.ceil(true_cost * 1.3)
+    elif(true_cost <= 13):
+        return math.ceil(true_cost * 1.2)
     return true_cost
 
 
 STRATEGIES = {
     "honesty": honest_offer,
+    "greedy": greedy_offer,
+    "optimistic": optimistic_offer,
+    "changing": changing_offer
 }
 
 
@@ -17,6 +35,7 @@ class Robot:
         self.strategy = strategy
         self.grid_info = grid_info      # [n, m] 
         self.dist_max = dist_max        
+        self.failures = 0
 
         self.cur_pos = [random.randint(0, grid_info[0] - 1),
                         random.randint(0, grid_info[1] - 1)]
@@ -50,6 +69,9 @@ class Robot:
         return offer
 
     def do_delivery(self):
+        if random.random() < FAIL_PROB:
+            self.failures += 1         
+            return False
         self.cur_pos = list(self.command["arrival"])
         self.total_cost += self.true_cost
         self.deliveries += 1

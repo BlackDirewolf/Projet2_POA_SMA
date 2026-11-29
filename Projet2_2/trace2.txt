@@ -1,0 +1,508 @@
+Manager1 -> R0 : cfp {'departure': [14, 8], 'arrival': [1, 9]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [14, 8], 'arrival': [1, 9]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [14, 8], 'arrival': [1, 9]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [14, 8], 'arrival': [1, 9]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [14, 8], 'arrival': [1, 9]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [14, 8], 'arrival': [1, 9]}
+R5 -> Manager1 : refused
+Manager1 -> R0 : cfp {'departure': [6, 0], 'arrival': [0, 1]}
+R0 -> Manager1 : proposal offer = 12
+Manager1 -> R1 : cfp {'departure': [6, 0], 'arrival': [0, 1]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [6, 0], 'arrival': [0, 1]}
+R2 -> Manager1 : proposal offer = 12
+Manager1 -> R3 : cfp {'departure': [6, 0], 'arrival': [0, 1]}
+R3 -> Manager1 : proposal offer = 16
+Manager1 -> R4 : cfp {'departure': [6, 0], 'arrival': [0, 1]}
+R4 -> Manager1 : proposal offer = 10
+Manager1 -> R5 : cfp {'departure': [6, 0], 'arrival': [0, 1]}
+R5 -> Manager1 : refused
+Manager1 -> R4 : accept-proposal payment = 10
+R4 -> Manager1 : inform delivery done, real cost = 13
+Manager1 -> R0 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [3, 3], 'arrival': [8, 9]}
+R0 -> Manager1 : proposal offer = 20
+Manager1 -> R1 : cfp {'departure': [3, 3], 'arrival': [8, 9]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [3, 3], 'arrival': [8, 9]}
+R2 -> Manager1 : proposal offer = 12
+Manager1 -> R3 : cfp {'departure': [3, 3], 'arrival': [8, 9]}
+R3 -> Manager1 : proposal offer = 16
+Manager1 -> R4 : cfp {'departure': [3, 3], 'arrival': [8, 9]}
+R4 -> Manager1 : proposal offer = 12
+Manager1 -> R5 : cfp {'departure': [3, 3], 'arrival': [8, 9]}
+R5 -> Manager1 : refused
+Manager1 -> R2 : accept-proposal payment = 12
+R2 -> Manager1 : inform delivery done, real cost = 12
+Manager1 -> R4 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [0, 8], 'arrival': [3, 11]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [0, 8], 'arrival': [3, 11]}
+R1 -> Manager1 : proposal offer = 9
+Manager1 -> R2 : cfp {'departure': [0, 8], 'arrival': [3, 11]}
+R2 -> Manager1 : proposal offer = 15
+Manager1 -> R3 : cfp {'departure': [0, 8], 'arrival': [3, 11]}
+R3 -> Manager1 : proposal offer = 20
+Manager1 -> R4 : cfp {'departure': [0, 8], 'arrival': [3, 11]}
+R4 -> Manager1 : proposal offer = 10
+Manager1 -> R5 : cfp {'departure': [0, 8], 'arrival': [3, 11]}
+R5 -> Manager1 : proposal offer = 19
+Manager1 -> R1 : accept-proposal payment = 9
+R1 -> Manager1 : inform delivery done, real cost = 9
+Manager1 -> R4 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [10, 11], 'arrival': [8, 6]}
+R0 -> Manager1 : proposal offer = 17
+Manager1 -> R1 : cfp {'departure': [10, 11], 'arrival': [8, 6]}
+R1 -> Manager1 : proposal offer = 14
+Manager1 -> R2 : cfp {'departure': [10, 11], 'arrival': [8, 6]}
+R2 -> Manager1 : proposal offer = 11
+Manager1 -> R3 : cfp {'departure': [10, 11], 'arrival': [8, 6]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [10, 11], 'arrival': [8, 6]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [10, 11], 'arrival': [8, 6]}
+R5 -> Manager1 : proposal offer = 10
+Manager1 -> R5 : accept-proposal payment = 10
+R5 -> Manager1 : inform delivery done, real cost = 7
+Manager1 -> R2 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [3, 7], 'arrival': [9, 4]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [3, 7], 'arrival': [9, 4]}
+R1 -> Manager1 : proposal offer = 13
+Manager1 -> R2 : cfp {'departure': [3, 7], 'arrival': [9, 4]}
+R2 -> Manager1 : proposal offer = 16
+Manager1 -> R3 : cfp {'departure': [3, 7], 'arrival': [9, 4]}
+R3 -> Manager1 : proposal offer = 19
+Manager1 -> R4 : cfp {'departure': [3, 7], 'arrival': [9, 4]}
+R4 -> Manager1 : proposal offer = 13
+Manager1 -> R5 : cfp {'departure': [3, 7], 'arrival': [9, 4]}
+R5 -> Manager1 : proposal offer = 15
+Manager1 -> R1 : accept-proposal payment = 13
+R1 -> Manager1 : inform delivery done, real cost = 13
+Manager1 -> R4 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [12, 13], 'arrival': [0, 12]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [12, 13], 'arrival': [0, 12]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [12, 13], 'arrival': [0, 12]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [12, 13], 'arrival': [0, 12]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [12, 13], 'arrival': [0, 12]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [12, 13], 'arrival': [0, 12]}
+R5 -> Manager1 : refused
+Manager1 -> R0 : cfp {'departure': [12, 2], 'arrival': [11, 6]}
+R0 -> Manager1 : proposal offer = 8
+Manager1 -> R1 : cfp {'departure': [12, 2], 'arrival': [11, 6]}
+R1 -> Manager1 : proposal offer = 10
+Manager1 -> R2 : cfp {'departure': [12, 2], 'arrival': [11, 6]}
+R2 -> Manager1 : proposal offer = 16
+Manager1 -> R3 : cfp {'departure': [12, 2], 'arrival': [11, 6]}
+R3 -> Manager1 : proposal offer = 19
+Manager1 -> R4 : cfp {'departure': [12, 2], 'arrival': [11, 6]}
+R4 -> Manager1 : proposal offer = 13
+Manager1 -> R5 : cfp {'departure': [12, 2], 'arrival': [11, 6]}
+R5 -> Manager1 : proposal offer = 16
+Manager1 -> R0 : accept-proposal payment = 8
+R0 -> Manager1 : inform delivery done, real cost = 8
+Manager1 -> R1 : reject-proposal
+Manager1 -> R4 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [5, 4], 'arrival': [2, 3]}
+R0 -> Manager1 : proposal offer = 12
+Manager1 -> R1 : cfp {'departure': [5, 4], 'arrival': [2, 3]}
+R1 -> Manager1 : proposal offer = 8
+Manager1 -> R2 : cfp {'departure': [5, 4], 'arrival': [2, 3]}
+R2 -> Manager1 : proposal offer = 12
+Manager1 -> R3 : cfp {'departure': [5, 4], 'arrival': [2, 3]}
+R3 -> Manager1 : proposal offer = 11
+Manager1 -> R4 : cfp {'departure': [5, 4], 'arrival': [2, 3]}
+R4 -> Manager1 : proposal offer = 9
+Manager1 -> R5 : cfp {'departure': [5, 4], 'arrival': [2, 3]}
+R5 -> Manager1 : proposal offer = 12
+Manager1 -> R1 : accept-proposal payment = 8
+R1 -> Manager1 : inform delivery done, real cost = 8
+Manager1 -> R4 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [12, 5], 'arrival': [1, 1]}
+R0 -> Manager1 : proposal offer = 17
+Manager1 -> R1 : cfp {'departure': [12, 5], 'arrival': [1, 1]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [12, 5], 'arrival': [1, 1]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [12, 5], 'arrival': [1, 1]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [12, 5], 'arrival': [1, 1]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [12, 5], 'arrival': [1, 1]}
+R5 -> Manager1 : proposal offer = 20
+Manager1 -> R0 : accept-proposal payment = 17
+R0 -> Manager1 : inform delivery done, real cost = 17
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [6, 1], 'arrival': [5, 13]}
+R0 -> Manager1 : proposal offer = 18
+Manager1 -> R1 : cfp {'departure': [6, 1], 'arrival': [5, 13]}
+R1 -> Manager1 : proposal offer = 19
+Manager1 -> R2 : cfp {'departure': [6, 1], 'arrival': [5, 13]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [6, 1], 'arrival': [5, 13]}
+R3 -> Manager1 : proposal offer = 23
+Manager1 -> R4 : cfp {'departure': [6, 1], 'arrival': [5, 13]}
+R4 -> Manager1 : proposal offer = 14
+Manager1 -> R5 : cfp {'departure': [6, 1], 'arrival': [5, 13]}
+R5 -> Manager1 : proposal offer = 20
+Manager1 -> R4 : accept-proposal payment = 14
+R4 -> Manager1 : inform delivery done, real cost = 19
+Manager1 -> R0 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [5, 9], 'arrival': [4, 12]}
+R0 -> Manager1 : proposal offer = 16
+Manager1 -> R1 : cfp {'departure': [5, 9], 'arrival': [4, 12]}
+R1 -> Manager1 : proposal offer = 13
+Manager1 -> R2 : cfp {'departure': [5, 9], 'arrival': [4, 12]}
+R2 -> Manager1 : proposal offer = 7
+Manager1 -> R3 : cfp {'departure': [5, 9], 'arrival': [4, 12]}
+R3 -> Manager1 : proposal offer = 17
+Manager1 -> R4 : cfp {'departure': [5, 9], 'arrival': [4, 12]}
+R4 -> Manager1 : proposal offer = 6
+Manager1 -> R5 : cfp {'departure': [5, 9], 'arrival': [4, 12]}
+R5 -> Manager1 : proposal offer = 13
+Manager1 -> R4 : accept-proposal payment = 6
+R4 -> Manager1 : inform delivery done, real cost = 8
+Manager1 -> R2 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [0, 11], 'arrival': [7, 8]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [0, 11], 'arrival': [7, 8]}
+R1 -> Manager1 : proposal offer = 20
+Manager1 -> R2 : cfp {'departure': [0, 11], 'arrival': [7, 8]}
+R2 -> Manager1 : proposal offer = 20
+Manager1 -> R3 : cfp {'departure': [0, 11], 'arrival': [7, 8]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [0, 11], 'arrival': [7, 8]}
+R4 -> Manager1 : proposal offer = 11
+Manager1 -> R5 : cfp {'departure': [0, 11], 'arrival': [7, 8]}
+R5 -> Manager1 : refused
+Manager1 -> R4 : accept-proposal payment = 11
+R4 -> Manager1 : inform delivery done, real cost = 15
+Manager1 -> R1 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [1, 14], 'arrival': [6, 1]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [1, 14], 'arrival': [6, 1]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [1, 14], 'arrival': [6, 1]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [1, 14], 'arrival': [6, 1]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [1, 14], 'arrival': [6, 1]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [1, 14], 'arrival': [6, 1]}
+R5 -> Manager1 : refused
+Manager1 -> R0 : cfp {'departure': [8, 4], 'arrival': [13, 10]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [8, 4], 'arrival': [13, 10]}
+R1 -> Manager1 : proposal offer = 18
+Manager1 -> R2 : cfp {'departure': [8, 4], 'arrival': [13, 10]}
+R2 -> Manager1 : proposal offer = 16
+Manager1 -> R3 : cfp {'departure': [8, 4], 'arrival': [13, 10]}
+R3 -> Manager1 : proposal offer = 24
+Manager1 -> R4 : cfp {'departure': [8, 4], 'arrival': [13, 10]}
+R4 -> Manager1 : proposal offer = 12
+Manager1 -> R5 : cfp {'departure': [8, 4], 'arrival': [13, 10]}
+R5 -> Manager1 : proposal offer = 16
+Manager1 -> R4 : accept-proposal payment = 12
+R4 -> Manager1 : inform delivery done, real cost = 16
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [9, 14], 'arrival': [13, 5]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [9, 14], 'arrival': [13, 5]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [9, 14], 'arrival': [13, 5]}
+R2 -> Manager1 : proposal offer = 19
+Manager1 -> R3 : cfp {'departure': [9, 14], 'arrival': [13, 5]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [9, 14], 'arrival': [13, 5]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [9, 14], 'arrival': [13, 5]}
+R5 -> Manager1 : refused
+Manager1 -> R2 : accept-proposal payment = 19
+R2 -> Manager1 : inform delivery done, real cost = 19
+Manager1 -> R0 : cfp {'departure': [9, 3], 'arrival': [11, 1]}
+R0 -> Manager1 : proposal offer = 14
+Manager1 -> R1 : cfp {'departure': [9, 3], 'arrival': [11, 1]}
+R1 -> Manager1 : proposal offer = 11
+Manager1 -> R2 : cfp {'departure': [9, 3], 'arrival': [11, 1]}
+R2 -> Manager1 : proposal offer = 10
+Manager1 -> R3 : cfp {'departure': [9, 3], 'arrival': [11, 1]}
+R3 -> Manager1 : proposal offer = 15
+Manager1 -> R4 : cfp {'departure': [9, 3], 'arrival': [11, 1]}
+R4 -> Manager1 : proposal offer = 11
+Manager1 -> R5 : cfp {'departure': [9, 3], 'arrival': [11, 1]}
+R5 -> Manager1 : proposal offer = 11
+Manager1 -> R2 : accept-proposal payment = 10
+R2 -> Manager1 : inform delivery done, real cost = 10
+Manager1 -> R1 : reject-proposal
+Manager1 -> R4 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [0, 10], 'arrival': [3, 12]}
+R0 -> Manager1 : proposal offer = 15
+Manager1 -> R1 : cfp {'departure': [0, 10], 'arrival': [3, 12]}
+R1 -> Manager1 : proposal offer = 14
+Manager1 -> R2 : cfp {'departure': [0, 10], 'arrival': [3, 12]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [0, 10], 'arrival': [3, 12]}
+R3 -> Manager1 : proposal offer = 21
+Manager1 -> R4 : cfp {'departure': [0, 10], 'arrival': [3, 12]}
+R4 -> Manager1 : proposal offer = 13
+Manager1 -> R5 : cfp {'departure': [0, 10], 'arrival': [3, 12]}
+R5 -> Manager1 : proposal offer = 17
+Manager1 -> R4 : accept-proposal payment = 13
+R4 -> Manager1 : inform delivery done, real cost = 18
+Manager1 -> R1 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [4, 1], 'arrival': [13, 3]}
+R0 -> Manager1 : proposal offer = 14
+Manager1 -> R1 : cfp {'departure': [4, 1], 'arrival': [13, 3]}
+R1 -> Manager1 : proposal offer = 15
+Manager1 -> R2 : cfp {'departure': [4, 1], 'arrival': [13, 3]}
+R2 -> Manager1 : proposal offer = 18
+Manager1 -> R3 : cfp {'departure': [4, 1], 'arrival': [13, 3]}
+R3 -> Manager1 : proposal offer = 17
+Manager1 -> R4 : cfp {'departure': [4, 1], 'arrival': [13, 3]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [4, 1], 'arrival': [13, 3]}
+R5 -> Manager1 : proposal offer = 20
+Manager1 -> R0 : accept-proposal payment = 14
+R0 -> Manager1 : inform delivery done, real cost = 14
+Manager1 -> R1 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [13, 1], 'arrival': [6, 4]}
+R0 -> Manager1 : proposal offer = 12
+Manager1 -> R1 : cfp {'departure': [13, 1], 'arrival': [6, 4]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [13, 1], 'arrival': [6, 4]}
+R2 -> Manager1 : proposal offer = 12
+Manager1 -> R3 : cfp {'departure': [13, 1], 'arrival': [6, 4]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [13, 1], 'arrival': [6, 4]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [13, 1], 'arrival': [6, 4]}
+R5 -> Manager1 : proposal offer = 20
+Manager1 -> R0 : accept-proposal payment = 12
+R0 -> Manager1 : inform delivery done, real cost = 12
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [7, 10], 'arrival': [13, 5]}
+R0 -> Manager1 : proposal offer = 18
+Manager1 -> R1 : cfp {'departure': [7, 10], 'arrival': [13, 5]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [7, 10], 'arrival': [13, 5]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [7, 10], 'arrival': [13, 5]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [7, 10], 'arrival': [13, 5]}
+R4 -> Manager1 : proposal offer = 12
+Manager1 -> R5 : cfp {'departure': [7, 10], 'arrival': [13, 5]}
+R5 -> Manager1 : proposal offer = 16
+Manager1 -> R4 : accept-proposal payment = 12
+R4 -> Manager1 : inform delivery done, real cost = 17
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [2, 5], 'arrival': [5, 3]}
+R0 -> Manager1 : proposal offer = 10
+Manager1 -> R1 : cfp {'departure': [2, 5], 'arrival': [5, 3]}
+R1 -> Manager1 : proposal offer = 7
+Manager1 -> R2 : cfp {'departure': [2, 5], 'arrival': [5, 3]}
+R2 -> Manager1 : proposal offer = 18
+Manager1 -> R3 : cfp {'departure': [2, 5], 'arrival': [5, 3]}
+R3 -> Manager1 : proposal offer = 12
+Manager1 -> R4 : cfp {'departure': [2, 5], 'arrival': [5, 3]}
+R4 -> Manager1 : proposal offer = 12
+Manager1 -> R5 : cfp {'departure': [2, 5], 'arrival': [5, 3]}
+R5 -> Manager1 : proposal offer = 15
+Manager1 -> R1 : accept-proposal payment = 7
+R1 -> Manager1 : inform delivery done, real cost = 7
+Manager1 -> R0 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R4 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [10, 4], 'arrival': [11, 14]}
+R0 -> Manager1 : proposal offer = 15
+Manager1 -> R1 : cfp {'departure': [10, 4], 'arrival': [11, 14]}
+R1 -> Manager1 : proposal offer = 17
+Manager1 -> R2 : cfp {'departure': [10, 4], 'arrival': [11, 14]}
+R2 -> Manager1 : proposal offer = 15
+Manager1 -> R3 : cfp {'departure': [10, 4], 'arrival': [11, 14]}
+R3 -> Manager1 : proposal offer = 26
+Manager1 -> R4 : cfp {'departure': [10, 4], 'arrival': [11, 14]}
+R4 -> Manager1 : proposal offer = 11
+Manager1 -> R5 : cfp {'departure': [10, 4], 'arrival': [11, 14]}
+R5 -> Manager1 : proposal offer = 15
+Manager1 -> R4 : accept-proposal payment = 11
+R4 -> Manager1 : inform delivery done, real cost = 15
+Manager1 -> R0 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [10, 10], 'arrival': [1, 9]}
+R0 -> Manager1 : proposal offer = 20
+Manager1 -> R1 : cfp {'departure': [10, 10], 'arrival': [1, 9]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [10, 10], 'arrival': [1, 9]}
+R2 -> Manager1 : proposal offer = 20
+Manager1 -> R3 : cfp {'departure': [10, 10], 'arrival': [1, 9]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [10, 10], 'arrival': [1, 9]}
+R4 -> Manager1 : proposal offer = 11
+Manager1 -> R5 : cfp {'departure': [10, 10], 'arrival': [1, 9]}
+R5 -> Manager1 : proposal offer = 16
+Manager1 -> R4 : accept-proposal payment = 11
+R4 -> Manager1 : failure Task reassigned
+Manager1 -> R5 : accept-proposal payment = 16
+R5 -> Manager1 : failure Task reassigned
+Manager1 -> R0 : accept-proposal payment = 20
+R0 -> Manager1 : inform delivery done, real cost = 20
+Manager1 -> R2 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [10, 2], 'arrival': [8, 11]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [10, 2], 'arrival': [8, 11]}
+R1 -> Manager1 : proposal offer = 17
+Manager1 -> R2 : cfp {'departure': [10, 2], 'arrival': [8, 11]}
+R2 -> Manager1 : proposal offer = 13
+Manager1 -> R3 : cfp {'departure': [10, 2], 'arrival': [8, 11]}
+R3 -> Manager1 : proposal offer = 24
+Manager1 -> R4 : cfp {'departure': [10, 2], 'arrival': [8, 11]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [10, 2], 'arrival': [8, 11]}
+R5 -> Manager1 : proposal offer = 17
+Manager1 -> R2 : accept-proposal payment = 13
+R2 -> Manager1 : inform delivery done, real cost = 13
+Manager1 -> R1 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [3, 2], 'arrival': [7, 6]}
+R0 -> Manager1 : proposal offer = 17
+Manager1 -> R1 : cfp {'departure': [3, 2], 'arrival': [7, 6]}
+R1 -> Manager1 : proposal offer = 11
+Manager1 -> R2 : cfp {'departure': [3, 2], 'arrival': [7, 6]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [3, 2], 'arrival': [7, 6]}
+R3 -> Manager1 : proposal offer = 11
+Manager1 -> R4 : cfp {'departure': [3, 2], 'arrival': [7, 6]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [3, 2], 'arrival': [7, 6]}
+R5 -> Manager1 : proposal offer = 17
+Manager1 -> R1 : accept-proposal payment = 11
+R1 -> Manager1 : inform delivery done, real cost = 11
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [4, 14], 'arrival': [10, 11]}
+R0 -> Manager1 : proposal offer = 17
+Manager1 -> R1 : cfp {'departure': [4, 14], 'arrival': [10, 11]}
+R1 -> Manager1 : proposal offer = 20
+Manager1 -> R2 : cfp {'departure': [4, 14], 'arrival': [10, 11]}
+R2 -> Manager1 : proposal offer = 16
+Manager1 -> R3 : cfp {'departure': [4, 14], 'arrival': [10, 11]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [4, 14], 'arrival': [10, 11]}
+R4 -> Manager1 : proposal offer = 12
+Manager1 -> R5 : cfp {'departure': [4, 14], 'arrival': [10, 11]}
+R5 -> Manager1 : refused
+Manager1 -> R4 : accept-proposal payment = 12
+R4 -> Manager1 : inform delivery done, real cost = 16
+Manager1 -> R2 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [8, 3], 'arrival': [10, 5]}
+R0 -> Manager1 : proposal offer = 17
+Manager1 -> R1 : cfp {'departure': [8, 3], 'arrival': [10, 5]}
+R1 -> Manager1 : proposal offer = 8
+Manager1 -> R2 : cfp {'departure': [8, 3], 'arrival': [10, 5]}
+R2 -> Manager1 : proposal offer = 12
+Manager1 -> R3 : cfp {'departure': [8, 3], 'arrival': [10, 5]}
+R3 -> Manager1 : proposal offer = 13
+Manager1 -> R4 : cfp {'departure': [8, 3], 'arrival': [10, 5]}
+R4 -> Manager1 : proposal offer = 10
+Manager1 -> R5 : cfp {'departure': [8, 3], 'arrival': [10, 5]}
+R5 -> Manager1 : proposal offer = 10
+Manager1 -> R1 : accept-proposal payment = 8
+R1 -> Manager1 : failure Task reassigned
+Manager1 -> R4 : accept-proposal payment = 10
+R4 -> Manager1 : inform delivery done, real cost = 14
+Manager1 -> R5 : reject-proposal
+Manager1 -> R2 : reject-proposal
+Manager1 -> R3 : reject-proposal
+Manager1 -> R0 : reject-proposal
+Manager1 -> R0 : cfp {'departure': [13, 12], 'arrival': [12, 0]}
+R0 -> Manager1 : refused
+Manager1 -> R1 : cfp {'departure': [13, 12], 'arrival': [12, 0]}
+R1 -> Manager1 : refused
+Manager1 -> R2 : cfp {'departure': [13, 12], 'arrival': [12, 0]}
+R2 -> Manager1 : proposal offer = 19
+Manager1 -> R3 : cfp {'departure': [13, 12], 'arrival': [12, 0]}
+R3 -> Manager1 : refused
+Manager1 -> R4 : cfp {'departure': [13, 12], 'arrival': [12, 0]}
+R4 -> Manager1 : refused
+Manager1 -> R5 : cfp {'departure': [13, 12], 'arrival': [12, 0]}
+R5 -> Manager1 : refused
+Manager1 -> R2 : accept-proposal payment = 19
+R2 -> Manager1 : inform delivery done, real cost = 19
+Manager1 -> R0 : cfp {'departure': [3, 13], 'arrival': [0, 12]}
+R0 -> Manager1 : proposal offer = 10
+Manager1 -> R1 : cfp {'departure': [3, 13], 'arrival': [0, 12]}
+R1 -> Manager1 : proposal offer = 15
+Manager1 -> R2 : cfp {'departure': [3, 13], 'arrival': [0, 12]}
+R2 -> Manager1 : refused
+Manager1 -> R3 : cfp {'departure': [3, 13], 'arrival': [0, 12]}
+R3 -> Manager1 : proposal offer = 20
+Manager1 -> R4 : cfp {'departure': [3, 13], 'arrival': [0, 12]}
+R4 -> Manager1 : proposal offer = 14
+Manager1 -> R5 : cfp {'departure': [3, 13], 'arrival': [0, 12]}
+R5 -> Manager1 : proposal offer = 16
+Manager1 -> R0 : accept-proposal payment = 10
+R0 -> Manager1 : inform delivery done, real cost = 10
+Manager1 -> R4 : reject-proposal
+Manager1 -> R1 : reject-proposal
+Manager1 -> R5 : reject-proposal
+Manager1 -> R3 : reject-proposal
